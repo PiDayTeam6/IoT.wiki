@@ -1,4 +1,4 @@
-
+![](https://github.com/PiDayTeam6/IoT/blob/master/pi-image.png)
 
 # 
 # A Raspberry Pi
