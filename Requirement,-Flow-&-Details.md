@@ -6,7 +6,7 @@
 
 # Google IoT Cloud
 ## Architecture
- 
+![](https://github.com/PiDayTeam6/IoT/blob/master/pidayarch1.png)
 ## Service Endpoint
 ### Host: 104.196.247.143
 ### Port: 1883
