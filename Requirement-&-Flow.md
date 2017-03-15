@@ -4,4 +4,10 @@
 ## B) Google Cloud MQTT broker ("Agosto open source IoT Message Broker" https://www.agosto.com/mqtt/) connected to Google pub/sub using Rabbit MQ.  It will provide message queues "t6mo" for the data sent from the Pi and "t6mt" for data sent to the Pi. [Naoki]
 ## C) A simple cloud application that subscribes via Google pub/sub to "t6mo" and then sends the data received back (with an "echo:" prefix) publish to "t6mt". [Naoki]
 
-  
+# Google IoT Cloud
+## Architecture
+ 
+## Service Endpoint
+### Host: 104.196.247.143
+### Port: 1883
+### Protocol: MQTT
