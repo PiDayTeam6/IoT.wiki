@@ -7,9 +7,6 @@ For the first approach, Google provides PUB/SUB client libraries with major lang
 
 Many of IoT device supports MQTT for messaging and Google PUB/SUB is not compatible to MQTT. This document describes Google Cloud Platform setup for the second approach. It enables IoT devices communicate with Google PUB/SUB over MQTT.
 
-Java client sample program we have uploaded is helpful to get started with the former approach:
-https://github.com/aerisiot/google-pubsub-client
-
 # Overview
 Following diagram illustrates outline of MQTT on Google PUB/SUB to install. An MQTT message sent to topic T6MO/# would be forwarded to a PUB/SUB topic t6mo. A message to PUB/SUB topic to-gateway goes to an MQTT topic. Topic name is specified by attribute "topic" (its value would be the topic on MQTT server).
 
@@ -107,3 +104,12 @@ tcp6       0      0 :::1883                 :::*                    LISTEN
 Lastly, you need to open port 1883 on GCP firewall. Follow the instruction in the link below:
 
 https://console.cloud.google.com/networking/firewalls/add
+
+## Verification
+An example PUB/SUB message handler is available:
+https://github.com/aerisiot/google-pubsub-client
+
+This program
+
+* Receives a message coming through device -> MQ broker -> PUB/SUB 
+* And echo back to PUB/SUB -> MQ broker -> device.
